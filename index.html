@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Кыргыз тили. Орфография — Мамадиева, Максутова (2026)</title>
-  <meta name="description" content="Окуу колдонмо «Кыргыз тили. Орфография»: Г.Б. Мамадиева, Ж.Ж. Максутова. Ош, 2026, 320 б. ISBN 978-9967-484-27-6. Скан: scan-1.pdf, scan-2.pdf.">
-  <meta name="author" content="Мамадиева Г.Б., Максутова Ж.Ж.">
+  <title>Окуу-дидактикалык тапшырмалар — Мамадиева, Максутова (2022)</title>
+  <meta name="description" content="Окуу-дидактикалык тапшырмалар. Кыргыз тилинин практикалык курсу. Ош, 2022, 148 б. ISBN 978-9967-18-822-8.">
+  <meta name="author" content="Мамадиева Г., Максутова Ж.">
   <style>
     :root {
       --bg: #f6f5f2;
@@ -44,6 +44,14 @@
       font-size: 0.95rem;
       color: var(--muted);
       font-family: system-ui, sans-serif;
+    }
+    .header-meta p {
+      margin: 0.35rem 0 0;
+      max-width: 40rem;
+    }
+    .header-meta p:first-child {
+      margin-top: 0.5rem;
+      color: var(--fg);
     }
     .row {
       display: flex;
@@ -92,6 +100,7 @@
       font-size: 0.9rem;
       border: none;
       cursor: pointer;
+      font-family: inherit;
     }
     .btn:hover { background: var(--btn-hover); }
     .btn.secondary {
@@ -130,24 +139,25 @@
 <body>
   <div class="wrap">
     <header>
-      <h1>Кыргыз тили<br><span style="font-size:1.05em">Орфография</span></h1>
-      <p>Г.Б. Мамадиева, Ж.Ж. Максутова · Ош, 2026 · окуу колдонмо · 2-басылыш</p>
+      <h1>Окуу-дидактикалык тапшырмалар.</h1>
+      <div class="header-meta">
+        <p>Мамадиева Г., Максутова Ж.</p>
+        <p>Окуу-дидактикалык тапшырмалар. Кыргыз тилинин практикалык курсу.  – Ош: 2022. 148 б</p>
+      </div>
     </header>
 
     <div class="row">
       <div class="cover">
-        <img src="cover.jpg" width="224" height="317" alt="Обложка: первая страница скана" loading="eager">
+        <img src="cover.jpg" width="224" height="317" alt="Обложка" loading="eager">
       </div>
       <div class="info">
         <h2>Маалымат</h2>
-        <p><strong>Библиография (тексттүү PDF — <code>book.pdf</code>):</strong> Мамадиева Г., Максутова Ж. <em>Кыргыз тили. Орфография</em> (окуу колдонмо). Жогорку окуу жайлардын окутуучулары жана улантуучу тайпаларынын студенттери үчүн. Оңдолуп, толукталып, 2-басылышы (1-басылышы 2021-жылы чыккан). Ош: «Кагаз ресурстары», 2026. — 320 б. ISBN 978-9967-484-27-6.</p>
-        <p><strong>Скан для чтения в браузере:</strong> <code>scan-1.pdf</code> и <code>scan-2.pdf</code> (отсканировано с бумаги; поиск по тексту в файле может не работать).</p>
-        <p lang="ru"><strong>Кратко по-русски:</strong> учебное пособие по орфографии кыргызского языка для преподавателей вузов и студентов программ непрерывного образования; предисловие подчёркивает развитие грамотной письменной и устной речи, практические упражнения и методические материалы.</p>
+        <p><strong>Библиография:</strong> Мамадиева Г., Максутова Ж. <em>Окуу-дидактикалык тапшырмалар. Кыргыз тилинин практикалык курсу.</em> – Ош: 2022. 148 б. ISBN 978-9967-18-822-8.</p>
+        <p>Макал-ылакаптар аркылуу адеп-ахлакка тарбиялоочу «Окуу-дидактикалык тапшырмалар» окуу куралында түрдүү усул-ыкмалар менен түзүлгөн тесттер, көнүгүүлөр, оюндар, тапшырмалар камтылган. Эмгек мектеп мугалимдерине, окуучуларга, жогорку жана орто окуу жайынын окутуучуларына, студенттерине жана жалпы эле кеп байлыгын баалаган кыргыз журтчулугуна арналган.</p>
         <div class="actions">
-          <a class="btn" href="scan-1.pdf" target="_blank" rel="noopener">Читать (часть 1)</a>
-          <a class="btn" href="scan-2.pdf" target="_blank" rel="noopener">Читать (часть 2)</a>
-          <a class="btn secondary" href="scan-1.pdf" download>Скачать (часть 1)</a>
-          <a class="btn secondary" href="scan-2.pdf" download>Скачать (часть 2)</a>
+          <a class="btn" href="okuu-didaktikalyk-tapshyrmalar-1.pdf" target="_blank" rel="noopener">Читать (часть 1)</a>
+          <a class="btn" href="okuu-didaktikalyk-tapshyrmalar-2.pdf" target="_blank" rel="noopener">Читать (часть 2)</a>
+          <button type="button" class="btn secondary" id="downloadBoth">Скачать обе части</button>
         </div>
       </div>
     </div>
@@ -155,27 +165,49 @@
     <section class="viewer" aria-label="Просмотр в браузере">
       <h3>Читать здесь</h3>
       <div class="frame-wrap">
-        <iframe id="pdfFrame" src="scan-1.pdf" title="Документ scan-1.pdf"></iframe>
+        <iframe id="pdfFrame" src="okuu-didaktikalyk-tapshyrmalar-1.pdf" title="Окуу-дидактикалык тапшырмалар — часть 1"></iframe>
       </div>
       <div class="actions" style="margin-top:0.75rem">
-        <a class="btn secondary" href="#" data-open="scan-1.pdf">Открыть часть 1</a>
-        <a class="btn secondary" href="#" data-open="scan-2.pdf">Открыть часть 2</a>
+        <a class="btn secondary" href="#" data-open="okuu-didaktikalyk-tapshyrmalar-1.pdf">Открыть часть 1</a>
+        <a class="btn secondary" href="#" data-open="okuu-didaktikalyk-tapshyrmalar-2.pdf">Открыть часть 2</a>
       </div>
     </section>
   </div>
   <script>
     (function () {
       const frame = document.getElementById('pdfFrame');
-      if (!frame) return;
-      document.addEventListener('click', (e) => {
-        const a = e.target && e.target.closest && e.target.closest('a[data-open]');
-        if (!a) return;
-        e.preventDefault();
-        const src = a.getAttribute('data-open');
-        if (!src) return;
-        frame.setAttribute('src', src);
-        frame.setAttribute('title', 'Документ ' + src);
-      });
+      if (frame) {
+        document.addEventListener('click', function (e) {
+          const a = e.target && e.target.closest && e.target.closest('a[data-open]');
+          if (!a) return;
+          e.preventDefault();
+          const src = a.getAttribute('data-open');
+          if (!src) return;
+          frame.setAttribute('src', src);
+          frame.setAttribute('title', src.indexOf('2.pdf') !== -1 ? 'Окуу-дидактикалык тапшырмалар — часть 2' : 'Окуу-дидактикалык тапшырмалар — часть 1');
+        });
+      }
+
+      var btn = document.getElementById('downloadBoth');
+      if (btn) {
+        btn.addEventListener('click', function () {
+          var files = [
+            'okuu-didaktikalyk-tapshyrmalar-1.pdf',
+            'okuu-didaktikalyk-tapshyrmalar-2.pdf'
+          ];
+          function trigger(href) {
+            var a = document.createElement('a');
+            a.href = href;
+            a.download = href.split('/').pop();
+            a.rel = 'noopener';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+          }
+          trigger(files[0]);
+          setTimeout(function () { trigger(files[1]); }, 450);
+        });
+      }
     })();
   </script>
 </body>
