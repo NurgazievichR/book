@@ -1,0 +1,14 @@
+## Не коммитим исходный большой скан (GitHub >100MB)
+scan.pdf
+book.pdf
+## Временные/служебные файлы
+.DS_Store
+Thumbs.db
+
+## Логи
+*.log
+
+## IDE
+.vscode/
+.idea/
+
